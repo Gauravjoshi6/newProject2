@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="./style.css"/>
+
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div>
+        <div class="navbar">
+            <!-- navbar  -->
+
+
+            <nav class="navigation">
+            <div class="logo-name">
+            <div class="logo">
+            
+             <img src="./images/Vector (3).png" id="first" alt="title"/>               
+              <img src="./images/Vector (1).png"  id="second" alt="title"/>
+              <img src="./images/Vector.png"  id="third" alt="title"/>
+        </div>
+        <div class="logo-text">
+            <h1 class="comp">COMPANY</h1>
+            <h3>business tagline</h3>
+        </div>
+        </div>
+            <div class="navbar-small">
+                <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+                <ul id="main-nav" class="unorder_nav">
+                    <li>
+                        <a href="#">Home</a>
+                    </li>
+                    <li>
+                        <a href="#">About Us</a>
+                        </li>
+                    <li>
+                        <a href="#">Our Services</a>
+                        </li>
+                    <li>
+                        <a href="#">Pricing</a>
+                        </li>
+                    <li>
+                        <a href="#">FAQ</a>
+                        </li>
+                </ul>
+
+                
+            </div>
+            <div>
+                <button class="nav_button">Get A Quote</button>
+            </div>
+
+            </nav>
+          <!-- navbar -->
+
+
+        </div>
+    </div>
+    <!-- Home -->
+    <div class="home-page">
+
+        <div class="home-part1">
+        <div class="resume">
+            <p>Your Resume  <br/><span>Deserves A Yes</span> <span><img id="lines" src="./images/Group 4.png" alt="lines"/></span>  Let's <br/> Make it Happen</p>
+        </div>
+        <div class="para">
+            <p>If your resume isn’t getting responses, it’s time for an upgrade. Get an ATS-optimized resume crafted by HR experts to help you land more interviews. Our resumes are designed to get your foot in the door and place your name at the top of the shortlist.</p>
+        </div>
+        <div class="Resume-contact">
+        <button id="resume-button">RESUME PAKAGES</button>
+        <button id="contact-button">CONTACT US</button>
+        </div>
+    </div>
+   
+    <div class="home-part2">
+    <div class="first-img">
+        <img src="./images/Group 3.png" alt="hero illustration"/>
+    </div>
+    <div class="image-cover">
+        <p id="four">4.9</p>
+        <div class="Rating">
+           <img src="./images/Frame 247.png" alt="rating stars"/>
+           <p>Instructor Rating</p>
+        </div>
+    </div>
+
+    <div class="image-cover1">
+        <img src="./images/Mask group.png" alt="avatar"/>
+        <div class="rsu-create">
+           <p id="two-plus">260+</p>
+           <p id="online">Online Resume <br/> Created</p>
+        </div>
+         </div>
+        </div>
+           <!-- home -->
+    </div>
+ 
+  <div class="home-bottom">
+
+   <div class="button-first"> 
+<button>What You Get</button>
+<div class="applicant">
+    <p>You’re not just another applicant and your resume shouldn’t look like one</p>
+
+</div>
+</div>
+<div class="cover-letter">
+   
+
+<div class="container">
+    <img src="./images/Frame 296.png" alt="resume"/>
+    <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes—not rejection piles.</p>
+</div>
+
+<div class="container">
+    <img src="./images/Frame 296 (1).png" alt="resume"/>
+    <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes—not rejection piles.</p>
+</div>
+
+<div class="container">
+    <img src="./images/Frame 297.png" alt="resume"/>
+    <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes—not rejection piles.</p>
+</div>
+
+<div class="container">
+    <img src="./images/Frame 296 (2).png" alt="resume"/>
+    <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes—not rejection piles.</p>
+</div>
+</div>
+
+
+
+    
+    </div>
+</body>
+<script>
+// Mobile nav toggle
+const toggle = document.querySelector('.mobile-menu-toggle');
+const nav = document.getElementById('main-nav');
+if (toggle && nav) {
+    const HAMB = '☰';
+    const CROSS = '✕';
+    toggle.textContent = HAMB;
+    toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open);
+        toggle.textContent = open ? CROSS : HAMB;
+    });
+}
+</script>
+</html>

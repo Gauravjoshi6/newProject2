@@ -1,0 +1,357 @@
+
+
+:root{
+    --red-color: #FA1239;
+    --stars-color: #FFAB00;
+    --gray-color: #FFFFFF;
+    --blue-color: #1CB098;
+    --darkgray-color: #666666;
+    --redlight-color: #FC4E6A;
+    --lighterred-color: #FECDD5;
+}
+
+.root-font{font-family: 'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.root-font *{font-family: inherit}
+.root-font{font-family: figtree, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+.sr-only{position:absolute!important;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.navbar{
+    display: flex;
+    width: 100%;
+    height: 100px;
+  
+    
+   
+}
+
+.navigation{
+    display: flex;
+   align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    
+    
+}
+
+/* ensure nav is positioned so absolutely-positioned open menu sits under it */
+.navigation{position:relative}
+ ul {
+   display: flex;
+ flex-direction: row;
+ list-style: none;
+    
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+}
+nav ul li a{
+    text-decoration: none;
+    outline: none;
+    color:#282828;
+    font-size:18px;
+    font-weight: 600;
+   font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  line-height: 1.15;
+}
+
+.nav_button{
+    background-color: #FA1239;
+    outline: none;
+    border: none ;
+    cursor: pointer;
+    padding: 10px 20px 10px 20px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 8px red;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+}
+/* hide mobile toggle by default; shown only at small breakpoints */
+.mobile-menu-toggle{display:none;background:none;border:0;font-size:22px;cursor:pointer;color:#282828;padding:6px;border-radius:6px}
+
+
+
+.logo{display:flex;align-items:center;gap:8px}
+.logo img{height:auto;max-width:40px}
+.logo #third{max-width:40px}
+.navigation{padding:0 24px}
+.logo-text h3{
+    font-size: 1.2rem;
+    font-weight: lighter;
+}
+.logo-name{
+     display: flex;   
+}
+
+/* Home page css */
+
+.home-page{
+    background-color: #FFCED6;
+    width: 100%;
+    min-height: calc(100vh - 100px);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-part1{
+    width: 620px;
+    height: 510px;
+}
+
+.resume p{
+    font-size: clamp(28px, 4.5vw, 64px);
+    font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  line-height: 1.15;
+
+}
+
+.resume span{
+    color: #FA1239;
+}
+
+.first-img img{
+    max-width: 100%;
+    height: auto;
+    max-height: 600px;
+}
+.resume{
+    position: relative;
+}
+
+.resume #lines{
+    position: absolute;
+    top: 134px;
+    left: 50px;
+}
+.para{
+        width: 410px;
+        line-height: 1.6;
+        margin-top: 38px;
+}
+
+#resume-button {
+    width: 202px;
+    padding: 14px 22px 14px 22px;
+    border-radius: 30px;
+    outline: none;
+    border: 1px  red solid;
+    color:#FA1239;
+    box-shadow: 2px 3px 8px red;
+
+}
+#contact-button {
+    width: 147px;
+     box-shadow: 2px 3px 8px red;
+    background-color: #FA1239;
+    padding: 14px 22px 14px 22px;
+    border-radius: 30px;
+    outline: none;
+    color: white;
+    border: 1px  red solid;
+}
+
+.image-cover{
+    padding:  20px 15px 20px 15px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    position: absolute;
+     top: 460px;
+     display:flex;
+     gap:10px;
+}
+
+.image-cover1{
+   display: flex;
+    padding:  30px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    position: absolute;
+     top: 570px;
+     right: 90px;
+     gap: 20px;
+}
+.logo #third{
+    position: absolute;
+    left: 20vh;
+}
+.logo #second{
+    position: absolute;
+    left: 23vh;
+    top: 1.5vh;
+}
+.logo #first{
+    position: absolute;
+    left: 22vh;
+}
+
+.image-cover #four{
+    font-size: 64px;
+    font-weight:600;
+    font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+    color:#1CB098;
+} 
+
+.Rating{
+    font-size: 24px;
+    font-weight: 600;
+    line-height: auto;
+    font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+    margin-left: 20px;
+}
+
+.image-cover1 img{
+     width: 80px;
+     height: 80px;
+}
+
+#two-plus{
+    font-size: 30px;
+    font-weight: bolder;
+    line-height: auto;
+}
+
+#online{
+    font-size: 17px;
+    line-height: auto;
+    color: #666666;
+    font-weight: 500;
+}
+
+.get-butt{
+   display: flex;
+   flex-direction: column;
+
+}
+
+.home-bottom{
+    display: flex;
+     flex-direction: column;
+    width: 1255px;
+    height: 599px;
+    margin: 50px 100px 50px 100px;
+    justify-content: top;
+    align-items: center;
+}
+.cover-letter{
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.button-first{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+
+    
+}
+.Resume-contact{
+    margin-top: 38px;
+}
+.button-first button{
+    padding: 10px 20px 10px 20px;
+    background-color: #FD92A4;
+    outline: none;
+    border-radius: 6px;   
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: auto;
+    
+}
+
+.applicant p {
+    font-size: 26px;
+    line-height: auto;
+    font-weight: 600;
+   font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+}
+.container{
+    background-color: #FFFFFF;
+    padding: 20px;  
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+   height: 450px;
+   width: 298.75px;
+   border-radius: 20px;
+   box-shadow: 2px 4px 8px black;
+}
+.container img{
+        width: 100%;
+        height: auto;
+    align-items: center;
+}
+.container p{
+    font-size: 18px;
+    line-height: 30px;
+    font-weight: 300;
+    font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  
+}
+
+/* Responsive breakpoints */
+@media (max-width: 1100px){
+    .home-bottom{width: 95%; margin: 40px auto}
+    .home-page{padding: 20px}
+    .image-cover{position: relative; top: auto; right: auto; left: auto; margin-top: 16px}
+    .image-cover1{position: relative; top: auto; right: auto; margin-top: 12px}
+}
+
+@media (max-width: 900px){
+    .navigation{padding: 0 16px; justify-content: space-between}
+    .navbar{height: 80px}
+    nav ul{display: none}
+    .mobile-menu-toggle{display:inline-flex}
+    /* show the opened nav as a panel under the nav on small screens */
+    nav ul.open{display:flex;flex-direction:column;gap:12px;position:absolute;top:100%;left:8px;right:8px;background:#fff;padding:12px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,0.12);z-index:40}
+    .mobile-menu-toggle{z-index:50}
+    .home-page{flex-direction: column; align-items: flex-start}
+    .home-part1{width: auto}
+    .para{width: 100%}
+    .home-bottom{width: 100%; margin: 20px 12px}
+    .cover-letter{flex-wrap: wrap; gap:16px; justify-content: center}
+    .container{width: calc(50% - 16px)}
+    .logo {
+        display: none;
+    }
+
+    .resume #lines{
+        display: none;
+    }
+}
+
+@media (max-width: 480px){
+    .navbar{height: 64px}
+    .comp{font-size: 1rem}
+    .resume p{font-size: clamp(20px, 8vw, 40px)}
+    .container{width: 100%; height: auto}
+    .image-cover .Rating p{font-size:14px}
+    .image-cover #four{font-size: clamp(28px, 8vw, 48px)}
+    .image-cover{padding: 12px}
+    .image-cover1{padding: 12px}
+    #resume-button, #contact-button{width: auto; padding: 10px 12px}
+}
+
+
